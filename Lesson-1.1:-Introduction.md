@@ -6,8 +6,8 @@ This lesson will teach you the following:
 
 ## Instructions
 
-### Getting Started:
+### Getting Started
 
-### Task List:
+### Task List
 
-### Final Step:
+### Final Step
