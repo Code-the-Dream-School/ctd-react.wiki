@@ -1,5 +1,5 @@
 <details>
-  <summary>Project Overview</summary>
+  <summary><a href="Home">Project Overview</a></summary>
 </details>
 
 <details>
