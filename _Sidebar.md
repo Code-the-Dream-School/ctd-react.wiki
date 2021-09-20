@@ -1,5 +1,9 @@
 <a href="Home">Project Overview</a>
 
+<a href="#">Grading Rubric</a>
+
+<a href="#">Commonly Asked Questions</a>
+
 <details>
   <summary>Section 1: React Fundamentals</summary>
   <ul style="list-style: none;">
