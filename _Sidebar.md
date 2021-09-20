@@ -4,14 +4,14 @@
   <summary>Section 1: React Fundamentals</summary>
   <ul style="list-style: none;">
     <li><a href="../wiki/Lesson-1.1:-Introduction-to-React">Lesson 1.1: Introduction to React</a></li>
-    <li><a href="../../wiki/Lesson-1.2:-React-Components">Lesson 1.2: React Components</a></li>
-    <li><a href="../../wiki/Lesson-1.3:-React-Props-and-State">Lesson 1.3: React Props and State</a></li>
-    <li><a href="../../wiki/Lesson-1.4:-Advanced-React-Props-and-State">Lesson 1.4: Advanced React Props and State</a></li>
-    <li><a href="../../wiki/Lesson-1.5:-React-Hooks">Lesson 1.5: React Hooks</a></li>
-    <li><a href="../../wiki/Lesson-1.6:-Title">Lesson 1.6: Title</a></li>
-    <li><a href="../../wiki/Lesson-1.7:-Advanced-React-State-and-Conditional-Rendering">Lesson 1.7: Advanced React State and Conditional Rendering</a></li>
-    <li><a href="../../wiki/Lesson-1.8:-Working-with-Asynchronous-Data">Lesson 1.8: Working with Asynchronous Data</a></li>
-    <li><a href="../../wiki/Lesson-1.9:-React-Forms">Lesson 1.9: React Forms</a></li>
+    <li><a href="../wiki/Lesson-1.2:-React-Components">Lesson 1.2: React Components</a></li>
+    <li><a href="../wiki/Lesson-1.3:-React-Props-and-State">Lesson 1.3: React Props and State</a></li>
+    <li><a href="../wiki/Lesson-1.4:-Advanced-React-Props-and-State">Lesson 1.4: Advanced React Props and State</a></li>
+    <li><a href="../wiki/Lesson-1.5:-React-Hooks">Lesson 1.5: React Hooks</a></li>
+    <li><a href="../wiki/Lesson-1.6:-Title">Lesson 1.6: Title</a></li>
+    <li><a href="../wiki/Lesson-1.7:-Advanced-React-State-and-Conditional-Rendering">Lesson 1.7: Advanced React State and Conditional Rendering</a></li>
+    <li><a href="../wiki/Lesson-1.8:-Working-with-Asynchronous-Data">Lesson 1.8: Working with Asynchronous Data</a></li>
+    <li><a href="../wiki/Lesson-1.9:-React-Forms">Lesson 1.9: React Forms</a></li>
   </ul>
 </details>
 
