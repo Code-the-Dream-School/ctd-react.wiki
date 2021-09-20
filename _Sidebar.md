@@ -5,9 +5,9 @@
 <details>
   <summary>Section 1: React Fundamentals</summary>
   <ul style="list-style: none;">
-    <li><a href="Lesson 1.1: Introduction to React">Lesson 1.1: Introduction to React</a></li>
-    <li><a href="Lesson 1.2: React Components">Lesson 1.2: React Components</a></li>
-    <li><a href="Lesson 1.3: React Props and State">Lesson 1.3: React Props and State</a></li>
+    <li><a href="Lesson-1.1:-Introduction-to-React">Lesson 1.1: Introduction to React</a></li>
+    <li><a href="Lesson-1.2:-React-Components">Lesson 1.2: React Components</a></li>
+    <li><a href="Lesson-1.3:-React-Props-and-State">Lesson 1.3: React Props and State</a></li>
     <li><a href="#">Lesson 1.4: Advanced React Props and State</a></li>
     <li><a href="#">Lesson 1.5: React Hooks</a></li>
     <li><a href="#">Lesson 1.6: Title</a></li>
