@@ -1,11 +1,11 @@
 <details>
-  <summary><a href="Home">Project Overview</a></summary>
+  <summary><a href="wiki/">Project Overview</a></summary>
 </details>
 
 <details>
   <summary>Section 1: React Fundamentals</summary>
   <ul style="list-style: none;">
-    <li><a href="Lesson-1.1:-Introduction-to-React">Lesson 1.1: Introduction to React</a></li>
+    <li><a href="wiki/Lesson-1.1:-Introduction-to-React">Lesson 1.1: Introduction to React</a></li>
     <li><a href="Lesson-1.2:-React-Components">Lesson 1.2: React Components</a></li>
     <li><a href="Lesson-1.3:-React-Props-and-State">Lesson 1.3: React Props and State</a></li>
     <li><a href="#">Lesson 1.4: Advanced React Props and State</a></li>
