@@ -22,9 +22,7 @@ This lesson will teach you the following:
 - JSX in React
 - Lists in React
 
-### Instructions
-
-#### Project Setup
+### Project Setup
 
 In your terminal, use the `create-react-app` script to generate a new React project:
 
@@ -44,14 +42,14 @@ Run the application:
 
     yarn start
 
-#### React Components and JSX
+### React Components and JSX
 
 - [ ] Open the `src/App.js` file
 - [ ] Remove the existing JSX from the component
 - [ ] Create a level-one heading that says "Todo List"
 - [ ] Create an unordered list (`<ul>`)
 
-#### Lists in React
+### Lists in React
 
 - [ ] Above the `App()` function, create an empty Array and store it in a variable named `todoList`
 - [ ] Inside the Array, create at least 3 Objects with the following properties:
